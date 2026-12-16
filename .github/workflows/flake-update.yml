@@ -26,7 +26,7 @@ jobs:
             echo "::endgroup::"
           done
       - name: Add, commit and push updated flakes
-        uses: stefanzweifel/git-auto-commit-action@main
+        uses: stefanzweifel/git-auto-commit-action@v7
         with: 
           commit_message: Automatic flake update on ${{ steps.date.outputs.date }}
         
